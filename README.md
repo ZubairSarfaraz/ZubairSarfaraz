@@ -1,40 +1,34 @@
 
-# Hi, I'm Zubair Sarfraz 👋
+# Zubair Sarfaraz
+### Zubair Analytics
 
-### Zubair Analytics | Data Analyst in Progress
+**Data Analyst | Business Intelligence | Data Visualization**
 
-I am building my career in Data Analytics and Business Intelligence, focusing on transforming raw data into meaningful insights that support better business decisions.
+I specialize in transforming raw data into meaningful insights through data analysis, visualization, and business intelligence.
 
-## 🛠️ Technical Skills
+My focus is on solving business problems, identifying trends, analyzing performance, and developing data-driven solutions using modern analytical tools.
 
+### Technical Expertise
 - Microsoft Excel & Advanced Excel
-- Power BI & Data Visualization
 - SQL & MySQL
+- Microsoft Power BI
 - DAX & Power Query
-- AI-assisted Data Analysis
+- Data Cleaning & Transformation
+- Data Visualization & Reporting
+- AI-Assisted Data Analytics
 
-## 📊 My Projects
+### Areas of Expertise
+- Business Intelligence
+- Sales & Performance Analytics
+- Business Reporting
+- Exploratory Data Analysis
+- Data-Driven Decision Making
 
-- Excel Sales Performance Dashboard
-- SQL E-commerce Data Analysis
-- Power BI Dashboard Projects
+### Featured Projects
+Coming soon: Real-world analytical projects and business intelligence solutions.
 
-## 🌱 Currently Learning
-
-- Advanced SQL
-- Power BI & Business Intelligence
-- Python for Data Analytics
-
-## 🎯 Career Goals
-
-To become a skilled Data Analyst and Business Intelligence professional, working on real-world business problems and data-driven solutions.
-
-## 🤝 Connect With Me
-
-- GitHub: ZubairSarfaraz
+### Professional Mission
+To continuously deepen my analytical expertise and build practical, impactful data solutions.
 
 ---
-
-**Zubair Analytics**  
-Turning Data into Insights.
- reach m
+**Zubair Analytics | Turning Data into Insights**
